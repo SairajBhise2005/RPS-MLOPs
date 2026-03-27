@@ -210,3 +210,4 @@ Possible extensions include:
 
 This project is intended as a **simple demonstration of integrating an
 ML inference step with a REST API service** using FastAPI.
+# RPS-MLOPs
